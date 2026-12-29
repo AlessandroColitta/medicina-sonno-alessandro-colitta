@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "source_profile": "default_it",
+  "updated_at": "2026-12-29T17:01:03+01:00",
+  "metrics": {
+    "pub_count": 13,
+    "first_author_count": 8,
+    "corresponding_count": 6,
+    "under_review_count": 4,
+    "congress_count": 19,
+    "invited_count": 3,
+    "cumulative_if_str": "60.5"
+  },
+  "section_hashes": {
+    "professional_experience": "00bd4cd639091a0b",
+    "education": "941c7f7c98d007e0",
+    "research": "bf3c2be476533350",
+    "technical_proficiency": "6411199c90e6766e",
+    "additional_info": "f9b3ac227caad46d"
+  },
+  "sections": [
+    {
+      "id": "professional_experience",
+      "title": "Esperienze professionali",
+      "kind": "timeline",
+      "entries": [
+        {
+          "date": "19 Novembre 2026",
+          "html": "Consulente per <strong>Idorsia Pharmaceuticals</strong>, con attività di divulgazione medica sull’insonnia al World Business Forum 2026 (Milano)."
+        },
+        {
+          "date": "6 Novembre 2026",
+          "html": "Consulente per la <strong>Federazione Italiana Tennis e Padel</strong> al raduno nazionale della squadra Under-14 (educazione al sonno e ottimizzazione dei ritmi sonno-veglia degli atleti)."
+        },
+        {
+          "date": "Dal Novembre 2026",
+          "html": "<strong>Editorial Board Member</strong> della rivista scientifica internazionale <em>Sleep Medicine</em>."
+        },
+        {
+          "date": "Dal Luglio 2026",
+          "html": "Collaborazione con la personal trainer e bodybuilder professionista IFBB-PRO Francesca D’anzi per percorsi personalizzati di benessere."
+        },
+        {
+          "date": "Dall’Aprile 2026",
+          "html": "<strong>Televisite di medicina del sonno</strong> sulla piattaforma <a href=\"https://fisiosonno.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Fisiosonno</a> e <strong>visite ambulatoriali</strong> presso il Comitato di Empoli della Croce Rossa Italiana."
+        },
+        {
+          "date": "Marzo - Maggio 2026",
+          "html": "Consulente per attività di <strong>prevenzione e benessere aziendale</strong> in collaborazione con SleepActa S.r.l."
+        },
+        {
+          "date": "Gennaio 2026",
+          "html": "<strong>Co-docente universitario</strong> per l’Attività Didattica Elettiva “Regolazione fisiologica del ritmo sonno-veglia e i suoi disturbi” presso l’<strong>Università di Pisa</strong>."
+        },
+        {
+          "date": "Dal Novembre 2023",
+          "html": "<strong>Diagnosi e gestione dei disturbi del ritmo sonno-veglia</strong> e refertazione di videopolisonnografia, elettroencefalogramma (EEG), actigrafia e monitoraggio cardiorespiratorio presso il <strong>Centro di Medicina del Sonno, U.O. Neurologia, AOUP (Pisa)</strong>."
+        },
+        {
+          "date": "Giugno - Luglio 2023",
+          "html": "Sostituto di Medico di Medicina Generale."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Formazione e titoli",
+      "kind": "timeline",
+      "entries": [
+        {
+          "date": "9 Luglio 2026",
+          "html": "<strong>Iscrizione all’Albo degli Esperti in Medicina del Sonno Italiano</strong> (Accademia Italiana di Medicina del Sonno, AIMS)."
+        },
+        {
+          "date": "27 Settembre 2025",
+          "html": "<strong>Certificazione di Esperto in Medicina del Sonno</strong> rilasciata dalla <strong>European Sleep Research Society (ESRS)</strong>."
+        },
+        {
+          "date": "Dal Novembre 2023",
+          "html": "<strong>Specialista in formazione in Neurologia</strong>, Università di Pisa, Centro di Riferimento Regionale per i Disturbi del Sonno, U.O. Neurologia, AOU Pisana."
+        },
+        {
+          "date": "2017 - 2023",
+          "html": "<strong>Laurea Specialistica in Medicina e Chirurgia LM-41</strong>, Università di Pisa.<br>Votazione finale: <strong>110 con lode e Dignità di Stampa</strong>."
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Attività di ricerca scientifica",
+      "kind": "research",
+      "prose_html": "<p>Partecipo attivamente a <strong>studi clinici e traslazionali sui disturbi del ritmo sonno-veglia</strong>, con particolare attenzione alla pratica quotidiana e all’innovazione diagnostica.</p><p>La mia attività di ricerca riguarda principalmente:</p><ul class=\"cv-list\"><li><strong>Diagnostica e trattamento dell’insonnia cronica</strong>, con focus su efficacia e sicurezza nella pratica clinica reale.</li><li>Utilizzo di <strong>dispositivi indossabili (actigrafia)</strong> per studiare i ritmi sonno-veglia in condizioni neurologiche e sistemiche.</li><li>Collaborazioni neurologiche su malattie neuromuscolari rare, biomarcatori di demenza nel paziente anziano e uso dell’elettroencefalogramma (EEG) in pronto soccorso.</li></ul><p class=\"cv-output-summary\">Ad oggi la mia produzione scientifica comprende <strong>{{pub_count}} pubblicazioni scientifiche internazionali</strong> indicizzate su PubMed e <strong>{{congress_count}} partecipazioni a congressi e workshop</strong>.</p>"
+    },
+    {
+      "id": "technical_proficiency",
+      "title": "Capacità tecnologiche e informatiche",
+      "kind": "timeline",
+      "entries": [
+        {
+          "date": "Linguaggi e analisi dati",
+          "html": "Utilizzo avanzato di <strong>R</strong> per gestione, analisi e visualizzazione dei dati. Sviluppo assistito da AI in <strong>Python</strong> e <strong>JavaScript</strong> per pipeline automatizzate e rispettose della privacy di estrazione ed elaborazione dati."
+        },
+        {
+          "date": "Intelligenza Artificiale",
+          "html": "Utilizzo di ambienti multi-modello (<strong>Google Antigravity</strong>) per revisione scientifica, sviluppo e automazione di flussi di lavoro. <strong>OpenEvidence</strong> per l’aggiornamento rapido sulla letteratura medica."
+        }
+      ]
+    },
+    {
+      "id": "additional_info",
+      "title": "Informazioni aggiuntive",
+      "kind": "timeline",
+      "entries": [
+        {
+          "date": "Lingue",
+          "html": "Italiano (Madrelingua), Inglese (Certificazione Cambridge C1), Spagnolo (Livello B1)."
+        },
+        {
+          "date": "Volontariato",
+          "html": "Volontario della <strong>Croce Rossa Italiana</strong> dal 2016 (Comitato di Empoli), con attività di supporto alle persone fragili e senza fissa dimora."
+        }
+      ]
+    }
+  ]
+}

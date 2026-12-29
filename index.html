@@ -1,532 +1,390 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="google-site-verification" content="RVfySJ7HiApzObSvpv_oCbCJ2uLfeqmkYPiBnCJLxMY" />
-    
-    <!-- === OTTIMIZZAZIONE SEO === -->
-    <title>Dott. Alessandro Colitta | Medicina del Sonno a Empoli e Online</title>
-    <meta name="description" content="Il Dott. Alessandro Colitta è un Medico esperto in disturbi del sonno, come insonnia, apnee in sonno, sindrome delle gambe senza riposo. Prenota una visita in questa pagina web.">
-    <meta name="keywords" content="medico sonno Empoli, sonno Empoli, medico sonno online, medico sonno, insonnia Empoli, apnee Empoli, insonnia online, apnee online, sonno televisita, specialista del sonno, actigrafia">
-    
-    <style>
-        /* === STILI GENERALI === */
-        :root {
-            --primary: #1e3a5f;      /* Blu notte, richiama la medicina e il sonno */
-            --secondary: #3b5998;
-            --accent: #27ae60;       /* Verde rassicurante per le call to action/prenotazioni */
-            --bg-light: #f8f9fa;
-            --text-dark: #333333;
-            --text-light: #ffffff;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="RVfySJ7HiApzObSvpv_oCbCJ2uLfeqmkYPiBnCJLxMY" />
+  <meta name="theme-color" content="#04111f">
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        }
+  <!-- === OTTIMIZZAZIONE SEO === -->
+  <title>Dott. Alessandro Colitta | Medicina del Sonno a Empoli e Online</title>
+  <meta name="description" content="Il Dott. Alessandro Colitta è un Medico esperto in disturbi del sonno, come insonnia, apnee in sonno, sindrome delle gambe senza riposo. Prenota una visita in ambulatorio a Empoli o online.">
+  <meta name="keywords" content="medico sonno Empoli, sonno Empoli, medico sonno online, medico sonno, insonnia Empoli, apnee Empoli, insonnia online, apnee online, sonno televisita, specialista del sonno, actigrafia">
 
-        body {
-            color: var(--text-dark);
-            line-height: 1.6;
-            background-color: var(--text-light);
-        }
+  <!-- Fonts leggeri con fallback di sistema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap">
 
-        html {
-            scroll-behavior: smooth;
-        }
-
-        /* === MENU DI NAVIGAZIONE === */
-        nav {
-            background-color: var(--text-light);
-            padding: 1rem 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-        }
-
-        .logo {
-            font-weight: 700;
-            font-size: 1.2rem;
-            color: var(--primary);
-            text-decoration: none;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-dark);
-            margin-left: 1.5rem;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: var(--secondary);
-        }
-
-        /* === SEZIONE EROE (HEADER) === */
-        .hero {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            color: var(--text-light);
-            padding: 6rem 5%;
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: 2.8rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .hero h2 {
-            font-size: 1.25rem;
-            font-weight: 300;
-            max-width: 800px;
-            margin: 0 auto;
-            line-height: 1.8;
-            color: #e2e8f0;
-        }
-
-        /* === SEZIONI === */
-        .section {
-            padding: 5rem 5%;
-        }
-
-        .section-light {
-            background-color: var(--bg-light);
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2.2rem;
-            margin-bottom: 1rem;
-            color: var(--primary);
-        }
-
-        .divider {
-            height: 4px;
-            width: 60px;
-            background-color: var(--secondary);
-            margin: 0 auto 3rem auto;
-            border-radius: 2px;
-        }
-
-        /* === GRIGLIE E CARDS === */
-        
-        /* Griglia flessibile di base */
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        /* Griglia fissa 2x2 (usata per la sezione "Attività") */
-        .grid-2x2 {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 2rem;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        /* Griglia fissa 1x3 */
-        .grid-3cols {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        /* Griglia fissa 1x2 (usata per la sezione "Prenota una visita") */
-        .grid-2cols {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 2rem;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .card {
-            background: var(--text-light);
-            padding: 2.5rem 1.5rem;
-            border-radius: 12px;
-            text-align: center;
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-            color: inherit;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-start;
-            align-items: center;
-        }
-
-        .card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 12px 25px rgba(0,0,0,0.1);
-        }
-
-        /* Stile per le immagini dentro le card */
-        .card-img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            border-radius: 8px;
-            margin-bottom: 1.5rem;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
-
-        /* Stile per le mappe iframe dentro le card */
-        .card-map {
-            width: 100%;
-            height: 200px;
-            border: 0;
-            border-radius: 8px;
-            margin-bottom: 1.5rem;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
-
-        .card h4 {
-            font-size: 1.3rem;
-            margin-bottom: 1rem;
-            color: var(--primary);
-        }
-
-        .card p {
-            font-size: 0.95rem;
-            color: #555;
-            margin-bottom: 1.5rem;
-            flex-grow: 1;
-        }
-
-        .btn {
-            display: inline-block;
-            background-color: var(--primary);
-            color: var(--text-light);
-            padding: 0.8rem 1.5rem;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: background-color 0.3s;
-            margin-top: auto;
-            width: 100%;
-        }
-
-        .btn:hover {
-            background-color: var(--secondary);
-        }
-
-        /* === TABELLA CV === */
-        .cv-container {
-            max-width: 1000px;
-            margin: 0 auto;
-            background: var(--text-light);
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        table th, table td {
-            padding: 1.2rem;
-            border-bottom: 1px solid #eaeaea;
-            vertical-align: top;
-        }
-
-        .cv-section-title {
-            background-color: var(--bg-light);
-            color: var(--primary);
-            font-size: 1.2rem;
-            font-weight: bold;
-            padding-top: 2rem;
-            border-bottom: 2px solid var(--primary);
-        }
-
-        .cv-date {
-            font-weight: 600;
-            width: 25%;
-            color: var(--secondary);
-        }
-
-        ul.cv-list {
-            margin-left: 1.5rem;
-            margin-top: 0.5rem;
-        }
-
-        /* === FOOTER === */
-        footer {
-            background-color: var(--primary);
-            color: var(--text-light);
-            padding: 3rem 5%;
-            text-align: center;
-        }
-
-        footer a {
-            color: #a0aec0;
-            text-decoration: none;
-            margin: 0 0.5rem;
-        }
-
-        footer a:hover {
-            color: var(--text-light);
-        }
-
-        .contact-info {
-            margin-top: 1.5rem;
-            font-size: 0.95rem;
-            color: #cbd5e0;
-        }
-
-        /* === RESPONSIVE DESIGN === */
-        @media (max-width: 900px) {
-            .grid-3cols {
-                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            }
-        }
-
-        @media (max-width: 768px) {
-            nav {
-                flex-direction: column;
-            }
-            .nav-links {
-                margin-top: 1rem;
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 1rem;
-            }
-            .nav-links a {
-                margin-left: 0;
-                font-size: 0.9rem;
-            }
-            
-            /* Su mobile, le griglie diventano a singola colonna */
-            .grid-2x2, .grid-3cols, .grid-2cols {
-                grid-template-columns: 1fr;
-            }
-
-            table, tbody, tr, td {
-                display: block;
-                width: 100%;
-            }
-            .cv-date {
-                width: 100%; /* FIX: Imposta la larghezza al 100% su mobile */
-                border-bottom: none;
-                padding-bottom: 0;
-                margin-top: 0.5rem; /* Aggiunge un po' di spazio sopra la data per non schiacciarla troppo */
-            }
-            table td:nth-child(2) {
-                padding-top: 0.5rem;
-				padding-bottom: 1.5rem; /* Diamo un po' più di spazio tra un'esperienza e l'altra */
-            }
-            .cv-section-title {
-                margin-top: 1rem;
-            }
-        }
-    </style>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <div class="site-shell">
+    <a href="#main-content" class="skip-link visually-hidden">Salta al contenuto principale</a>
 
     <!-- NAVBAR -->
-    <nav>
+    <nav class="navbar" aria-label="Navigazione principale">
+      <div class="navbar-inner">
         <a href="#" class="logo">Dott. Alessandro Colitta</a>
         <div class="nav-links">
-            <a href="#attivita">Attività</a>
-            <a href="#prenota">Prenota una visita</a>
-            <a href="#cv">Curriculum Vitae</a>
+          <a href="#attivita">Attività</a>
+          <a href="#ricerca">Ricerca</a>
+          <a href="#cv">Curriculum vitae</a>
+          <a href="#prenota" class="nav-cta">Prenota una visita</a>
         </div>
+      </div>
     </nav>
 
-    <!-- HEADER -->
-    <header class="hero">
-        <h1>Dott. Alessandro Colitta</h1>
-        <h2><strong>Medico con certificazione di "Esperto in Medicina del Sonno"</strong> europea e italiana.<br><br>Esperienza nei più frequenti disturbi del sonno: insonnia, apnee in sonno, eccessiva sonnolenza diurna, sindrome delle gambe senza riposo e parasonnie.<br><br>
-		<strong>Visite</strong> di medicina del sonno <strong> online e a Empoli (FI)</strong></h2>
-    </header>
+    <main id="main-content" tabindex="-1">
+      <!-- HERO -->
+      <header class="hero">
+        <div class="hero-inner">
+          <div class="hero-portrait-wrap">
+            <picture>
+              <source srcset="assets/img/portrait.webp" type="image/webp">
+              <img src="assets/img/portrait.jpg"
+                   alt="Ritratto del Dott. Alessandro Colitta"
+                   class="hero-portrait"
+                   width="126"
+                   height="126"
+                   fetchpriority="high">
+            </picture>
+          </div>
 
-    <!-- ATTIVITÀ (GRIGLIA 2x2 CON IMMAGINI) -->
-    <section id="attivita" class="section section-light">
-        <h2 class="section-title">Scopri le mie attività</h2>
-        <div class="divider"></div>
-        <div class="grid-2x2">
-            <a href="#prenota" class="card">
-                <img src="2026-02-24-06-25-51-275.jpg" alt="Prenota una visita" class="card-img">
-                <h4>Prenota una Visita</h4>
-                <p>Scopri i servizi disponibili e le modalità di prenotazione.</p>
-            </a>
-            <a href="#cv" class="card">
-                <img src="Foto crop.jpg" alt="Curriculum Vitae" class="card-img">
-                <h4>Curriculum Vitae</h4>
-                <p>Conosci le mie esperienze professionali e la mia formazione accademica.</p>
-            </a>
-            <a href="https://scholar.google.com/citations?user=HKPvho4AAAAJ&hl=en" target="_blank" class="card">
-                <img src="research.png" alt="Pubblicazioni Scientifiche" class="card-img">
-                <h4>Pubblicazioni Scientifiche</h4>
-                <p>Visualizza il mio profilo Google Scholar e l'attività di ricerca sul sonno.</p>
-            </a>
-            <a href="https://www.linkedin.com/in/alessandrocolitta000/" target="_blank" class="card">
-                <img src="Coffee.png" alt="Novità in Medicina del Sonno" class="card-img">
-                <h4>Novità in Medicina del Sonno</h4>
-                <p>Vai alla mia pagina LinkedIn dove pubblico news periodiche sulla medicina del sonno.</p>
-            </a>
+          <h1>Dott. Alessandro Colitta</h1>
+
+          <p class="hero-lead">
+            <strong>Medico con certificazione di “Esperto in Medicina del Sonno”</strong> europea (ESRS) e italiana (AIMS).
+          </p>
+          <p class="hero-lead">
+            Esperienza nei più frequenti disturbi del sonno: insonnia, apnee in sonno, eccessiva sonnolenza diurna, sindrome delle gambe senza riposo e parasonnie.
+          </p>
+          <p class="hero-location">
+            Visite di medicina del sonno online e in ambulatorio a Empoli (FI)
+          </p>
         </div>
-    </section>
+      </header>
 
-    <!-- PRENOTA UNA VISITA (GRIGLIA 1x2 CON MAPPA E IMMAGINE) -->
-    <section id="prenota" class="section">
-        <h2 class="section-title">Prenota una visita</h2>
-        <div class="divider"></div>
-        <div class="grid-2cols">
-            
+      <!-- ATTIVITA (GRIGLIA 2x2 COMPATTA CON 4 WIDGET INTERATTIVI IN UNICA SCHERMATA) -->
+      <section id="attivita" class="section">
+        <div class="section-inner">
+          <div class="section-header">
+            <h2 class="section-title">Scopri le mie attività</h2>
+          </div>
+
+          <div class="grid-2x2">
+            <!-- Card 1: Prenota una visita (Logo originale in negativo senza sfondo con zoom su hover) -->
+            <a href="#prenota" id="booking-activity-card" class="card activity-card">
+              <div class="widget-hud widget-logo-box" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/img/logo-visita-neg.webp" type="image/webp">
+                  <img src="assets/img/logo-visita-neg.png"
+                       alt=""
+                       class="booking-logo-img"
+                       width="96"
+                       height="110"
+                       loading="eager">
+                </picture>
+              </div>
+              <h3>Prenota una visita</h3>
+              <p>Scopri i servizi disponibili in ambulatorio a Empoli o in televisita e scegli l’orario più comodo.</p>
+            </a>
+
+            <!-- Card 2: Widget EEG Interattivo -> Curriculum vitae -->
+            <a href="#cv" id="eeg-cv-card" class="card activity-card card-eeg">
+              <div class="widget-hud" aria-hidden="true">
+                <div class="widget-hud-top">
+                  <span class="widget-live-badge">
+                    <span class="widget-live-dot"></span>
+                    Elettroencefalogramma in sonno
+                  </span>
+                </div>
+                <div class="eeg-canvas-wrap">
+                  <canvas id="eeg-canvas"></canvas>
+                </div>
+                <div class="eeg-axis">
+                  <span>00s</span><span>03s</span><span>06s</span><span>09s</span><span>12s</span><span>15s</span>
+                </div>
+              </div>
+              <h3>Curriculum vitae</h3>
+              <p>Scopri cosa hanno prodotto le mie onde cerebrali</p>
+            </a>
+
+            <!-- Card 3: Widget Ricerca scientifica (Mini Monitor Google Scholar Live) -->
+            <a href="#ricerca" class="card activity-card">
+              <div class="widget-hud" aria-hidden="true">
+                <div class="widget-hud-top">
+                  <span class="widget-live-badge">
+                    <span class="widget-live-dot"></span>
+                    Andamento citazioni
+                  </span>
+                </div>
+                <div class="research-mini-body">
+                  <svg id="research-mini-svg" class="research-mini-svg" viewBox="0 0 175 76">
+                    <defs>
+                      <linearGradient id="miniBarGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#49c5b6"/>
+                        <stop offset="100%" stop-color="#2779a7"/>
+                      </linearGradient>
+                    </defs>
+                    <line x1="8" y1="58" x2="167" y2="58" stroke="rgba(130,174,206,0.25)" stroke-width="1"/>
+                    <rect class="research-mini-bar" x="22" y="54" width="26" height="4" rx="2.5" fill="url(#miniBarGrad)"/>
+                    <text x="35" y="50" text-anchor="middle" fill="#eef5fb" font-family="var(--font-mono)" font-size="9" font-weight="700">4</text>
+                    <text x="35" y="72" text-anchor="middle" fill="#7f9bb5" font-family="var(--font-mono)" font-size="8.5">2024</text>
+                    <rect class="research-mini-bar" x="75" y="44" width="26" height="14" rx="2.5" fill="url(#miniBarGrad)"/>
+                    <text x="88" y="40" text-anchor="middle" fill="#eef5fb" font-family="var(--font-mono)" font-size="9" font-weight="700">15</text>
+                    <text x="88" y="72" text-anchor="middle" fill="#7f9bb5" font-family="var(--font-mono)" font-size="8.5">2025</text>
+                    <rect class="research-mini-bar" x="128" y="16" width="26" height="42" rx="2.5" fill="url(#miniBarGrad)"/>
+                    <text x="141" y="12" text-anchor="middle" fill="#eef5fb" font-family="var(--font-mono)" font-size="9" font-weight="700">47</text>
+                    <text x="141" y="72" text-anchor="middle" fill="#7f9bb5" font-family="var(--font-mono)" font-size="8.5">2026</text>
+                  </svg>
+                  <div class="research-mini-stats">
+                    <div class="mini-stat-row">
+                      <span class="mini-stat-lbl">Articoli</span>
+                      <span id="mini-pub-count" class="mini-stat-num">13</span>
+                    </div>
+                    <div class="mini-stat-row">
+                      <span class="mini-stat-lbl">Citazioni</span>
+                      <span id="mini-cit-count" class="mini-stat-num">67</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <h3>Ricerca scientifica</h3>
+              <p>Visualizza la mia attività di ricerca.</p>
+            </a>
+
+            <!-- Card 4: Widget Novita in medicina del sonno (Curva del ritmo circadiano 24h) -->
+            <a href="https://www.linkedin.com/in/alessandrocolitta000/" target="_blank" rel="noopener noreferrer" id="news-activity-card" class="card activity-card">
+              <div class="widget-hud widget-circadian-box" aria-hidden="true">
+                <div class="circadian-canvas-wrap">
+                  <canvas id="circadian-canvas"></canvas>
+                </div>
+                <div class="eeg-axis">
+                  <span>00h</span><span>06h</span><span>12h</span><span>18h</span><span>24h</span>
+                </div>
+              </div>
+              <h3>Novità in medicina del sonno</h3>
+              <p>Vai alla mia pagina LinkedIn dove pubblico news periodiche sulla medicina del sonno.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRENOTA UNA VISITA (GRIGLIA 1x2) -->
+      <section id="prenota" class="section">
+        <div class="section-inner">
+          <div class="section-header">
+            <h2 class="section-title">Prenota una visita</h2>
+          </div>
+
+          <div class="grid-2cols">
             <!-- Visita in Ambulatorio -->
-            <div class="card">
-                <iframe class="card-map" src="https://maps.google.com/maps?q=Croce%20Rossa%20Comitato%20di%20Empoli&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" title="Mappa Croce Rossa Empoli"></iframe>
-                <h4>In ambulatorio, visita di medicina del sonno</h4>
-        <strong>Sede:</strong> Via Arnolfo di Cambio 60, Empoli (CRI)</p>
-        <p><strong>Costo:</strong><br>
-				90€ solo visita<br>
-				130€ visita con monitoraggio domiciliare del sonno (actigrafia)<br><br>
-        <em>Se non trovi un orario che fa per te, contattami via email.</em></p>
-                <a href="https://calendar.app.google/C3ArzsP9YHu14g2y5" target="_blank" class="btn">Prenota qui</a>
-            </div>
-            
+            <article class="card booking-card">
+              <iframe class="card-map"
+                      src="https://maps.google.com/maps?q=Croce%20Rossa%20Comitato%20di%20Empoli&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                      loading="lazy"
+                      title="Mappa sede ambulatorio Croce Rossa Empoli"
+                      referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <h3>In ambulatorio, visita di medicina del sonno</h3>
+              <div class="booking-meta">
+                <p><strong>Sede:</strong> Via Arnolfo di Cambio 60, Empoli (CRI)</p>
+                <ul class="price-list">
+                  <li>
+                    <span>Solo visita specialistica</span>
+                    <span class="price-tag">90€</span>
+                  </li>
+                  <li>
+                    <span>Visita + monitoraggio domiciliare del sonno (actigrafia)</span>
+                    <span class="price-tag">130€</span>
+                  </li>
+                </ul>
+                <p class="booking-note">Se non trovi un orario che fa per te, contattami via email.</p>
+              </div>
+              <a href="https://calendar.app.google/C3ArzsP9YHu14g2y5" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                Prenota visita in ambulatorio
+              </a>
+            </article>
+
             <!-- Televisita -->
-            <div class="card">
-                <img src="Coffee crop.png" alt="Televisita di Medicina del Sonno" class="card-img">
-                <h4>Televisita di medicina del sonno</h4>
-                <p>La tua televisita in videochiamata, dal luogo che preferisci.<br><br>
-                <strong>Costo:</strong><br>
-                70€ solo visita<br>
-                150€ visita con monitoraggio domiciliare del sonno (actigrafia)</p>
-                <a href="https://fisiosonno.com/dott-alessandro-colitta/" target="_blank" class="btn">Prenota qui</a>
+            <article class="card booking-card">
+              <div class="card-media">
+                <picture>
+                  <source srcset="assets/img/televisita.webp" type="image/webp">
+                  <img src="assets/img/televisita.jpg"
+                       alt="Televisita di medicina del sonno in videochiamata"
+                       class="card-img"
+                       width="800"
+                       height="226"
+                       loading="lazy">
+                </picture>
+              </div>
+              <h3>Televisita di medicina del sonno</h3>
+              <div class="booking-meta">
+                <p>La tua televisita in videochiamata, comodamente dal luogo che preferisci.</p>
+                <ul class="price-list">
+                  <li>
+                    <span>Solo televisita specialistica</span>
+                    <span class="price-tag">70€</span>
+                  </li>
+                  <li>
+                    <span>Televisita + monitoraggio domiciliare del sonno (actigrafia)</span>
+                    <span class="price-tag">150€</span>
+                  </li>
+                </ul>
+              </div>
+              <a href="https://fisiosonno.com/dott-alessandro-colitta/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                Prenota televisita su Fisiosonno
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CURRICULUM VITAE (sincronizzato automaticamente da CV Studio) -->
+      <section id="cv" class="section">
+        <div class="section-inner">
+          <div class="section-header">
+            <h2 class="section-title">Curriculum vitae</h2>
+          </div>
+
+          <div class="cv-shell">
+            <div id="cv-dynamic-root">
+              <!-- AUTO_CV_SNAPSHOT_START -->
+              <div class="cv-block">
+                <h3 class="cv-block-title">Esperienze professionali</h3>
+                <div class="cv-timeline">
+                  <div class="cv-row">
+                    <div class="cv-date">19 Novembre 2026</div>
+                    <div class="cv-content">Consulente per <strong>Idorsia Pharmaceuticals</strong>, con attività di divulgazione medica sull’insonnia al World Business Forum 2026 (Milano).</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">6 Novembre 2026</div>
+                    <div class="cv-content">Consulente per la <strong>Federazione Italiana Tennis e Padel</strong> al raduno nazionale della squadra Under-14 (educazione al sonno e ottimizzazione dei ritmi sonno-veglia degli atleti).</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Dal Novembre 2026</div>
+                    <div class="cv-content"><strong>Editorial Board Member</strong> della rivista scientifica internazionale <em>Sleep Medicine</em>.</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Dal Luglio 2026</div>
+                    <div class="cv-content">Collaborazione con la personal trainer e bodybuilder professionista IFBB-PRO Francesca D’anzi per percorsi personalizzati di benessere.</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Dall’Aprile 2026</div>
+                    <div class="cv-content"><strong>Televisite di medicina del sonno</strong> sulla piattaforma <a href="https://fisiosonno.com/" target="_blank" rel="noopener noreferrer">Fisiosonno</a> e <strong>visite ambulatoriali</strong> presso il Comitato di Empoli della Croce Rossa Italiana.</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Marzo - Maggio 2026</div>
+                    <div class="cv-content">Consulente per attività di <strong>prevenzione e benessere aziendale</strong> in collaborazione con SleepActa S.r.l.</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Gennaio 2026</div>
+                    <div class="cv-content"><strong>Co-docente universitario</strong> per l’Attività Didattica Elettiva “Regolazione fisiologica del ritmo sonno-veglia e i suoi disturbi” presso l’<strong>Università di Pisa</strong>.</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Dal Novembre 2023</div>
+                    <div class="cv-content"><strong>Diagnosi e gestione dei disturbi del ritmo sonno-veglia</strong> e refertazione di videopolisonnografia, elettroencefalogramma (EEG), actigrafia e monitoraggio cardiorespiratorio presso il <strong>Centro di Medicina del Sonno, U.O. Neurologia, AOUP (Pisa)</strong>.</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Giugno - Luglio 2023</div>
+                    <div class="cv-content">Sostituto di Medico di Medicina Generale.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cv-block">
+                <h3 class="cv-block-title">Formazione e titoli</h3>
+                <div class="cv-timeline">
+                  <div class="cv-row">
+                    <div class="cv-date">9 Luglio 2026</div>
+                    <div class="cv-content"><strong>Iscrizione all’Albo degli Esperti in Medicina del Sonno Italiano</strong> (Accademia Italiana di Medicina del Sonno, AIMS).</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">27 Settembre 2025</div>
+                    <div class="cv-content"><strong>Certificazione di Esperto in Medicina del Sonno</strong> rilasciata dalla <strong>European Sleep Research Society (ESRS)</strong>.</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Dal Novembre 2023</div>
+                    <div class="cv-content"><strong>Specialista in formazione in Neurologia</strong>, Università di Pisa, Centro di Riferimento Regionale per i Disturbi del Sonno, U.O. Neurologia, AOU Pisana.</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">2017 - 2023</div>
+                    <div class="cv-content"><strong>Laurea Specialistica in Medicina e Chirurgia LM-41</strong>, Università di Pisa.<br>Votazione finale: <strong>110 con lode e Dignità di Stampa</strong>.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cv-block" id="ricerca">
+                <h3 class="cv-block-title">Attività di ricerca scientifica</h3>
+                <div class="cv-research-prose">
+                  <p>Partecipo attivamente a <strong>studi clinici e traslazionali sui disturbi del ritmo sonno-veglia</strong>, con particolare attenzione alla pratica quotidiana e all’innovazione diagnostica.</p><p>La mia attività di ricerca riguarda principalmente:</p><ul class="cv-list"><li><strong>Diagnostica e trattamento dell’insonnia cronica</strong>, con focus su efficacia e sicurezza nella pratica clinica reale.</li><li>Utilizzo di <strong>dispositivi indossabili (actigrafia)</strong> per studiare i ritmi sonno-veglia in condizioni neurologiche e sistemiche.</li><li>Collaborazioni neurologiche su malattie neuromuscolari rare, biomarcatori di demenza nel paziente anziano e uso dell’elettroencefalogramma (EEG) in pronto soccorso.</li></ul><p class="cv-output-summary">Ad oggi la mia produzione scientifica comprende <strong>13 pubblicazioni scientifiche internazionali</strong> indicizzate su PubMed e <strong>19 partecipazioni a congressi e workshop</strong>.</p>
+                </div>
+                <div class="research-dashboard">
+                  <div class="cv-metrics-col" aria-label="Sintesi produzione scientifica">
+                    <div class="metric-pill"><span class="metric-value">13</span><span class="metric-label">Pubblicazioni peer-reviewed</span></div>
+                    <div class="metric-pill"><span class="metric-value">19</span><span class="metric-label">Partecipazioni a congressi</span></div>
+                  </div>
+                  <div id="scholar-widget-slot"></div>
+                </div>
+              </div>
+
+              <div class="cv-block">
+                <h3 class="cv-block-title">Capacità tecnologiche e informatiche</h3>
+                <div class="cv-timeline">
+                  <div class="cv-row">
+                    <div class="cv-date">Linguaggi e analisi dati</div>
+                    <div class="cv-content">Utilizzo avanzato di <strong>R</strong> per gestione, analisi e visualizzazione dei dati. Sviluppo assistito da AI in <strong>Python</strong> e <strong>JavaScript</strong> per pipeline automatizzate e rispettose della privacy di estrazione ed elaborazione dati.</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Intelligenza Artificiale</div>
+                    <div class="cv-content">Utilizzo di ambienti multi-modello (<strong>Google Antigravity</strong>) per revisione scientifica, sviluppo e automazione di flussi di lavoro. <strong>OpenEvidence</strong> per l’aggiornamento rapido sulla letteratura medica.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cv-block">
+                <h3 class="cv-block-title">Informazioni aggiuntive</h3>
+                <div class="cv-timeline">
+                  <div class="cv-row">
+                    <div class="cv-date">Lingue</div>
+                    <div class="cv-content">Italiano (Madrelingua), Inglese (Certificazione Cambridge C1), Spagnolo (Livello B1).</div>
+                  </div>
+                  <div class="cv-row">
+                    <div class="cv-date">Volontariato</div>
+                    <div class="cv-content">Volontario della <strong>Croce Rossa Italiana</strong> dal 2016 (Comitato di Empoli), con attività di supporto alle persone fragili e senza fissa dimora.</div>
+                  </div>
+                </div>
+              </div>
+              <!-- AUTO_CV_SNAPSHOT_END -->
             </div>
-
+          </div>
         </div>
-    </section>
-
-    <!-- CURRICULUM VITAE -->
-    <section id="cv" class="section section-light">
-        <h2 class="section-title">Curriculum Vitae</h2>
-        <div class="divider"></div>
-        <div class="cv-container">
-            <table>
-                <tbody>
-                    <!-- ESPERIENZE PROFESSIONALI -->
-                    <tr><td colspan="2" class="cv-section-title">Esperienze professionali</td></tr>
-                    <tr>
-                        <td class="cv-date">Novembre 2026</td>
-                        <td>Consulente scientifico per Federazione Italiana Tennis e Padel e Idorsia Pharmaceuticals Italy.</td>
-                    </tr>
-					<tr>
-                        <td class="cv-date">Dal Luglio 2026</td>
-                        <td>In collaborazione con la personal trainer e bodybuilder professionista IFBB-PRO Francesca D'anzi per programmi di wellness.</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">Dall'Aprile 2026</td>
-                        <td><strong>Televisite</strong> di <strong>medicina del sonno</strong> sulla piattaforma Fisiosonno.</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">Marzo-Maggio 2026</td>
-                        <td>Consulente per attività di <strong>prevenzione e benessere aziendale</strong> in collaborazione con SleepActa s.r.l.</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">Gennaio 2026</td>
-                        <td><strong>Co-docente Universitario</strong> per l’Attività Didattica Elettiva “Regolazione fisiologica del ritmo sonno-veglia e i suoi disturbi” presso l’<strong>Università di Pisa</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">Dal Novembre 2023</td>
-                        <td><strong>Diagnosi e gestione di disturbi del ritmo sonno-veglia</strong>, refertazione dei seguenti esami strumentali presso il <strong>Centro di Medicina del Sonno, U.O. Neurologia, AOUP</strong>: videopolisonnografia, elettroencefalogramma, actigrafia, monitoraggio cardiorespiratorio.</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">Giugno-Luglio 2023</td>
-                        <td>Sostituto di medico di medicina generale.</td>
-                    </tr>
-
-                    <!-- FORMAZIONE -->
-                    <tr><td colspan="2" class="cv-section-title">Formazione e Titoli</td></tr>
-                    <tr>
-                        <td class="cv-date">09 Luglio 2026</td>
-                        <td><strong>Iscrizione all'Albo degli Esperti in Medicina del Sonno Italiano</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">27 Settembre 2025</td>
-                        <td><strong>Certificazione di Esperto in Medicina del Sonno</strong> rilasciata dalla <strong>European Sleep Research Society</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">Dal Novembre 2023</td>
-                        <td><strong>Specialista in formazione</strong>, Università di Pisa, Centro di Medicina del Sonno, U.O. Neurologia, Azienda Ospedaliera Universitaria Pisana.</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">2017 - 2023</td>
-                        <td><strong>Laurea Specialistica in Medicina e Chirurgia LM-41, Università di Pisa</strong><br>Voto: 110 con lode e dignità di stampa.</td>
-                    </tr>
-
-                    <!-- RICERCA -->
-                    <tr><td colspan="2" class="cv-section-title">Attività di Ricerca Scientifica</td></tr>
-                    <tr>
-                        <td colspan="2">
-                            Partecipo attivamente a <strong>studi riguardanti i disturbi del ritmo sonno-veglia</strong> come membro dei team del prof. Ugo Faraguna e della prof.ssa Enrica Bonanni.<br><br>
-                            La mia attività di ricerca riguarda principalmente:
-                            <ul class="cv-list">
-                                <li>Utilizzo di <strong>dispositivi indossabili</strong> (actigrafia) per il monitoraggio dei ritmi sonno-veglia.</li>
-                                <li><strong>Diagnostica e trattamento dell’insonnia</strong>.</li>
-							</ul><br>
-							Inoltre, mi sono occupato di sintomatologia delle malattie neuromuscolari rare e utilizzo di biomarcatori di demenza per la predizione dell’accesso in pronto soccorso in soggetti anziani.<br>
-							Vedi le mie pubblicazioni scientifiche nella sezione dedicata!<br>
-                        </td>
-                    </tr>
-
-                    <!-- COMPETENZE TECNOLOGICHE -->
-                    <tr><td colspan="2" class="cv-section-title">Capacità Tecnologiche e Informatiche</td></tr>
-                    <tr>
-                        <td class="cv-date">Analisi e gestione dati</td>
-                        <td>Linguaggi di programmazione R, MATLAB e Python per estrazione, analisi e visualizzazione di dati.</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">Intelligenza artificiale</td>
-                        <td>Gemini 3.1 Pro, Claude Sonnet, NotebookLM per studio, coding, e presentazioni. Consensus e OpenEvidence per revisioni della letteratura.</td>
-                    </tr>
-
-                    <!-- INFO AGGIUNTIVE -->
-                    <tr><td colspan="2" class="cv-section-title">Informazioni Aggiuntive</td></tr>
-                    <tr>
-                        <td class="cv-date">Lingue</td>
-                        <td>Italiano (Madrelingua), Inglese (C1 Level), Spagnolo (B1).</td>
-                    </tr>
-                    <tr>
-                        <td class="cv-date">Volontariato</td>
-                        <td>Membro della Croce Rossa Italiana dal 2016 (Comitato di Empoli).</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </section>
+      </section>
+    </main>
 
     <!-- FOOTER -->
     <footer>
-        <div style="font-size: 1.5rem; font-weight: bold; margin-bottom: 1rem;">Dott. Alessandro Colitta</div>
-        <div>
-            <a href="https://www.linkedin.com/in/alessandrocolitta000/" target="_blank">LinkedIn</a> |
-            <a href="https://scholar.google.com/citations?user=HKPvho4AAAAJ&hl=en" target="_blank">Google Scholar</a>
-        </div>
-        <div class="contact-info">
-            <p>Email: <a href="mailto:colitta.med@gmail.com" style="margin: 0; color: var(--accent);">colitta.med@gmail.com</a></p>
-            <p>Via Arnolfo di Cambio, 60, Empoli, FI, Italia (Sede Croce Rossa Italiana)</p>
-            <p style="margin-top: 1rem; font-size: 0.8rem;">Copyright © 2026 Dott. Alessandro Colitta - Tutti i diritti riservati.</p>
-        </div>
+      <div class="footer-name">Dott. Alessandro Colitta</div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/alessandrocolitta000/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=HKPvho4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://sonnomed.it/alessandro-colitta/" target="_blank" rel="noopener noreferrer">Albo AIMS</a>
+        <a href="https://esrs.eu/news/esrs-examination/2025-sleep-medicine-examination-successful-participants/" target="_blank" rel="noopener noreferrer">Albo ESRS</a>
+      </div>
+      <div class="contact-info">
+        <p>Email: <a href="mailto:colitta.med@gmail.com">colitta.med@gmail.com</a></p>
+        <p>Via Arnolfo di Cambio 60, Empoli (FI), Italia (Sede Croce Rossa Italiana)</p>
+        <p class="copyright">Copyright © 2026 Dott. Alessandro Colitta. Tutti i diritti riservati.</p>
+      </div>
     </footer>
+  </div>
 
+  <script defer src="assets/js/starfield.js"></script>
+  <script defer src="assets/js/eeg-widget.js"></script>
+  <script defer src="assets/js/activity-widgets.js"></script>
+  <script defer src="assets/js/cv-scholar.js"></script>
 </body>
 </html>
