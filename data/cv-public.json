@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "source_profile": "default_it",
-  "updated_at": "2026-12-30T09:38:04+01:00",
+  "updated_at": "2026-12-30T09:39:27+01:00",
   "metrics": {
     "pub_count": 13,
     "first_author_count": 8,
     "corresponding_count": 6,
-    "under_review_count": 4,
+    "under_review_count": 5,
     "congress_count": 19,
     "invited_count": 3,
     "cumulative_if_str": "60.5"
