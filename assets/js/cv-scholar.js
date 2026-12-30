@@ -71,7 +71,7 @@
         metricsCol.innerHTML = `
           <div class="metric-pill">
             <span class="metric-value">${metrics.pub_count ?? '-'}</span>
-            <span class="metric-label">Pubblicazioni peer-reviewed</span>
+            <span class="metric-label">Pubblicazioni</span>
           </div>
           <div class="metric-pill">
             <span class="metric-value">${metrics.congress_count ?? '-'}</span>

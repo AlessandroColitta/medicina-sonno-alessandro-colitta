@@ -89,7 +89,7 @@
       "id": "research",
       "title": "Attività di ricerca scientifica",
       "kind": "research",
-      "prose_html": "<p>Partecipo attivamente a <strong>studi clinici e traslazionali sui disturbi del ritmo sonno-veglia</strong>, con particolare attenzione alla pratica quotidiana e all’innovazione diagnostica.</p><p>La mia attività di ricerca riguarda principalmente:</p><ul class=\"cv-list\"><li><strong>Diagnostica e trattamento dell’insonnia cronica</strong>, con focus su efficacia e sicurezza nella pratica clinica reale.</li><li>Utilizzo di <strong>dispositivi indossabili (actigrafia)</strong> per studiare i ritmi sonno-veglia in condizioni neurologiche e sistemiche.</li><li>Collaborazioni neurologiche su malattie neuromuscolari rare, biomarcatori di demenza nel paziente anziano e uso dell’elettroencefalogramma (EEG) in pronto soccorso.</li></ul><p class=\"cv-output-summary\">Ad oggi la mia produzione scientifica comprende <strong>{{pub_count}} pubblicazioni scientifiche internazionali</strong> indicizzate su PubMed e <strong>{{congress_count}} partecipazioni a congressi e workshop</strong>.</p>"
+      "prose_html": "<p>Partecipo attivamente a studi <strong>sui disturbi del ritmo sonno-veglia</strong>.</p><p>La mia attività di ricerca riguarda principalmente:</p><ul class=\"cv-list\"><li><strong>Diagnostica e trattamento dell’insonnia cronica</strong>, con focus su efficacia e sicurezza nella pratica clinica.</li><li>Utilizzo di <strong>dispositivi indossabili (actigrafia)</strong> per studiare i ritmi sonno-veglia in condizioni neurologiche e sistemiche.</li><li>Neurologia clinica (sintomatologia delle malattie neuromuscolari, biomarcatori di demenza nel paziente non autonomo, uso dell’elettroencefalogramma in pronto soccorso).</li></ul>"
     },
     {
       "id": "technical_proficiency",
@@ -98,7 +98,7 @@
       "entries": [
         {
           "date": "Linguaggi e analisi dati",
-          "html": "Utilizzo avanzato di <strong>R</strong> per gestione, analisi e visualizzazione dei dati. Sviluppo assistito da AI in <strong>Python</strong> e <strong>JavaScript</strong> per pipeline automatizzate e rispettose della privacy di estrazione ed elaborazione dati."
+          "html": "Utilizzo avanzato di <strong>R</strong> per gestione, analisi e visualizzazione dei dati. Sviluppo assistito da AI in <strong>Python</strong> e <strong>JavaScript</strong> per pipeline automatizzate di estrazione dati."
         },
         {
           "date": "Intelligenza Artificiale",
