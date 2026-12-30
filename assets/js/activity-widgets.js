@@ -43,9 +43,9 @@
                   width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="3"
                   fill="url(#miniBarGrad)" />
             <text x="${cx.toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle"
-                  fill="#eef5fb" font-family="var(--font-mono)" font-size="9" font-weight="700">${val}</text>
+                  fill="#a8c0d6" font-family="var(--font-mono)" font-size="9" font-weight="700">${val}</text>
             <text x="${cx.toFixed(1)}" y="${(h - 4).toFixed(1)}" text-anchor="middle"
-                  fill="#7f9bb5" font-family="var(--font-mono)" font-size="8.5">${d.year}</text>
+                  fill="#a8c0d6" font-family="var(--font-mono)" font-size="8.5">${d.year}</text>
           `;
         })
         .join('');
@@ -53,8 +53,8 @@
       svg.innerHTML = `
         <defs>
           <linearGradient id="miniBarGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#49c5b6" />
-            <stop offset="100%" stop-color="#2779a7" />
+            <stop offset="0%" stop-color="#a8c0d6" />
+            <stop offset="100%" stop-color="rgba(168, 192, 214, 0.5)" />
           </linearGradient>
         </defs>
         <line x1="${padL}" y1="${padT + plotH}" x2="${w - padR}" y2="${padT + plotH}"

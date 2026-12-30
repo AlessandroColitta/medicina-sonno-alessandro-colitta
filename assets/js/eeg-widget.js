@@ -141,12 +141,12 @@
     ctx.stroke();
     ctx.restore();
 
-    // Main clinical EEG trace
+    // Main clinical EEG trace (matching normal text color #a8c0d6)
     const grad = ctx.createLinearGradient(0, 0, width, 0);
-    grad.addColorStop(0, 'rgba(56, 163, 209, 0.45)');
-    grad.addColorStop(0.2, '#38a3d1');
-    grad.addColorStop(0.82, hovered ? '#49c5b6' : '#38a3d1');
-    grad.addColorStop(1, '#7ce6d9');
+    grad.addColorStop(0, 'rgba(168, 192, 214, 0.48)');
+    grad.addColorStop(0.2, '#a8c0d6');
+    grad.addColorStop(0.85, hovered ? '#d0e0ee' : '#a8c0d6');
+    grad.addColorStop(1, '#dce9f4');
 
     ctx.strokeStyle = grad;
     ctx.lineWidth = hovered ? 1.65 : 1.45;
@@ -168,7 +168,7 @@
     ctx.stroke();
 
     // Subtle live leading stylus dot
-    ctx.fillStyle = hovered ? '#e6d24c' : '#49c5b6';
+    ctx.fillStyle = hovered ? '#eef5fb' : '#a8c0d6';
     ctx.beginPath();
     ctx.arc(lastX - 1, lastY, hovered ? 2.6 : 2.1, 0, Math.PI * 2);
     ctx.fill();

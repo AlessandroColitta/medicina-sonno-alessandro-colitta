@@ -139,9 +139,9 @@
         const y = padT + plotH - (val / niceMax) * plotH;
         return `
           <line x1="${padL}" y1="${y.toFixed(1)}" x2="${svgW - padR}" y2="${y.toFixed(1)}"
-                stroke="rgba(130,174,206,0.2)" stroke-dasharray="3 4" stroke-width="1" />
+                stroke="rgba(168,192,214,0.22)" stroke-dasharray="3 4" stroke-width="1" />
           <text x="${padL - 7}" y="${(y + 3.5).toFixed(1)}" text-anchor="end"
-                fill="#7f9bb5" font-family="var(--font-mono)" font-size="10">${val}</text>
+                fill="#a8c0d6" font-family="var(--font-mono)" font-size="10">${val}</text>
         `;
       })
       .join('');
@@ -165,7 +165,7 @@
                   width="${barW.toFixed(1)}" height="${h.toFixed(1)}" rx="4"
                   fill="url(#scholarBarGrad)" />
             <text x="${cx.toFixed(1)}" y="${(y - 6).toFixed(1)}" text-anchor="middle"
-                  fill="#eef5fb" font-family="var(--font-mono)" font-size="11" font-weight="700">${val}</text>
+                  fill="#a8c0d6" font-family="var(--font-mono)" font-size="11" font-weight="700">${val}</text>
             <text x="${cx.toFixed(1)}" y="${(svgH - 6).toFixed(1)}" text-anchor="middle"
                   fill="#a8c0d6" font-family="var(--font-mono)" font-size="10.5">${item.year}</text>
           </g>
@@ -198,8 +198,8 @@
               <title>Citazioni per anno su Google Scholar</title>
               <defs>
                 <linearGradient id="scholarBarGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#49c5b6" />
-                  <stop offset="100%" stop-color="#2779a7" />
+                  <stop offset="0%" stop-color="#a8c0d6" />
+                  <stop offset="100%" stop-color="rgba(168, 192, 214, 0.5)" />
                 </linearGradient>
               </defs>
               ${gridLines}
