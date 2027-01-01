@@ -1,7 +1,7 @@
 {
   "scholar_id": "HKPvho4AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=HKPvho4AAAAJ&hl=en",
-  "updated_at": "2026-12-30",
+  "updated_at": "2027-01-01",
   "source": "google_scholar",
   "metrics": {
     "citations_all": 69,
@@ -10,7 +10,7 @@
     "h_index_recent": 5,
     "i10_index_all": 3,
     "i10_index_recent": 3,
-    "since_year": 2021
+    "since_year": 2022
   },
   "citations_per_year": [
     {
@@ -23,7 +23,7 @@
     },
     {
       "year": 2026,
-      "citations": 49
+      "citations": 48
     }
   ]
 }
